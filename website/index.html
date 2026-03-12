@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mini-Projekt - Modul 347</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <nav>
+            <div class="logo">Modul 347</div>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#info">Info</a></li>
+                <li><a href="#docker">Docker</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main>
+        <section id="home" class="hero">
+            <h1>Mini-Projekt</h1>
+            <p>NGINX Webserver in Docker &mdash; Modul 347</p>
+            <a href="#info" class="btn">Mehr erfahren</a>
+        </section>
+
+        <section id="info" class="section">
+            <h2>Projektinfo</h2>
+            <div class="cards">
+                <div class="card">
+                    <h3>Webserver</h3>
+                    <p>NGINX alpine-basiertes Docker-Image als Webserver.</p>
+                </div>
+                <div class="card">
+                    <h3>Port</h3>
+                    <p>Die Webseite ist unter Port <strong>8080</strong> erreichbar.</p>
+                </div>
+                <div class="card">
+                    <h3>Volumes</h3>
+                    <p>Website-Dateien und Logs werden in lokalen Verzeichnissen gespeichert.</p>
+                </div>
+            </div>
+        </section>
+
+        <section id="docker" class="section dark">
+            <h2>Docker starten</h2>
+            <pre><code>docker compose up -d</code></pre>
+            <p>Danach unter <strong>http://localhost:8080</strong> aufrufen.</p>
+        </section>
+    </main>
+
+    <footer>
+        <p>Mini-Projekt &mdash; Modul 347 &mdash; Docker &amp; Containerisierung</p>
+    </footer>
+</body>
+</html>

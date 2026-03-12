@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  webserver:
+    build: .
+    container_name: mini-projekt-webserver
+    ports:
+      - "8080:80"
+    volumes:
+      # Website files (HTML, CSS, etc.) in local directory
+      - ./website:/usr/share/nginx/html
+      # Log files in local directory
+      - ./logs:/var/log/nginx
+    restart: unless-stopped
